@@ -165,7 +165,7 @@ main { display: block; }
 }
 .section-sand .eyebrow,
 .section-white .eyebrow,
-.section-foam .eyebrow { color: var(--oat); }
+.section-foam .eyebrow { color: #7f5a2c; }
 .hero h1 {
   font-size: clamp(2.15rem, 4.8vw, 3.6rem);
   max-width: 12ch;
