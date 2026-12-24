@@ -1559,7 +1559,7 @@ def privacy():
 
 
 def accessibility():
-    body = page_hero("Accessibility", "Accessibility Statement", "This statement was last updated on September 29, 2026.") + """
+    body = page_hero("Accessibility", "Accessibility Statement", "This statement was last updated on December 24, 2026.") + """
     <section class="section section-sand"><div class="wrap prose">
       <p>We at Friends of Scenic 30A are working to make our site accessible to people with disabilities.</p>
       <h2>What web accessibility is</h2>
